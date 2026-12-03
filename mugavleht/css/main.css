@@ -814,8 +814,8 @@ select {
 
 .ligipaasetavus-nupp {
     background-color: #1a1a1a;
-    border-color: #1a1a1a;
-    color: #1a1a1a;
+    border-color: white;
+    color: white;
 }
 
 .messageboard {
